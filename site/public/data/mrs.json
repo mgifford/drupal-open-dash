@@ -101,103 +101,103 @@
   },
   {
     "project": "project/webform",
-    "iid": 976,
-    "title": "ci: #3636958 Run Webform 6.2.x CI on PHP 8.4",
+    "iid": 1042,
+    "title": "Issue #3585969 by Codex: Handle missing Contribute module",
     "author": "jrockowitz",
-    "created_at": "2026-11-10T20:20:17.136Z",
-    "merged_at": "2026-11-10T21:21:29.365Z",
+    "created_at": "2026-12-18T22:09:48.193Z",
+    "merged_at": "2026-12-19T12:35:38.285Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/976"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1042"
   },
   {
     "project": "project/webform",
-    "iid": 974,
-    "title": "Issue #3635533 by jrockowitz: Support CAPTCHA 2.0.12 placement",
+    "iid": 1040,
+    "title": "Issue #3530205: Close the off-canvas element editor through Drupal's dialog API",
     "author": "jrockowitz",
-    "created_at": "2026-11-05T13:48:14.860Z",
-    "merged_at": "2026-11-05T17:40:23.328Z",
+    "created_at": "2026-12-18T21:28:39.168Z",
+    "merged_at": "2026-12-19T12:12:08.730Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/974"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1040"
   },
   {
     "project": "project/webform",
-    "iid": 969,
-    "title": "fix: #3581263 Skip draft lookup for unsaved source entities",
-    "author": "ishfaqafridi85",
-    "created_at": "2026-10-27T05:40:37.170Z",
-    "merged_at": "2026-11-02T16:04:13.513Z",
+    "iid": 1037,
+    "title": "Make Tabby Optional",
+    "author": "jrockowitz",
+    "created_at": "2026-12-18T19:09:14.983Z",
+    "merged_at": "2026-12-19T12:10:46.022Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/969"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1037"
   },
   {
     "project": "project/webform",
-    "iid": 966,
-    "title": "fix: #3538392 Fix WebformImageSelectElementTest",
-    "author": "lkmorlan",
-    "created_at": "2026-10-26T15:00:36.995Z",
-    "merged_at": "2026-10-27T17:55:51.368Z",
+    "iid": 1035,
+    "title": "Issue #3523314: Document access for the default embedded webform submissions display",
+    "author": "jrockowitz",
+    "created_at": "2026-12-18T17:54:00.599Z",
+    "merged_at": "2026-12-19T12:15:06.106Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/966"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1035"
   },
   {
     "project": "project/webform",
-    "iid": 957,
-    "title": "fix: #3465838 Clean-up .gitlab-ci.yml",
-    "author": "lkmorlan",
-    "created_at": "2026-10-07T14:17:28.849Z",
-    "merged_at": "2026-10-07T15:10:13.563Z",
+    "iid": 1028,
+    "title": "#3647937: Options limit: a boolean limit of 0 saved in the UI is treated as unlimited",
+    "author": "gokhan.mertcan",
+    "created_at": "2026-12-18T10:05:19.520Z",
+    "merged_at": "2026-12-18T15:57:48.336Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/957"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1028"
   },
   {
     "project": "project/webform",
-    "iid": 946,
-    "title": "fix: #3590360 Make tests pass on PHP 8.5",
-    "author": "lkmorlan",
-    "created_at": "2026-09-23T19:26:19.283Z",
-    "merged_at": "2026-10-06T13:41:52.947Z",
+    "iid": 1027,
+    "title": "#3647920: Email handler sends the \"Empty\" option email when an option with value 0 is selected",
+    "author": "gokhan.mertcan",
+    "created_at": "2026-12-18T08:39:22.301Z",
+    "merged_at": "2026-12-18T16:39:28.652Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/946"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1027"
   },
   {
     "project": "project/webform",
-    "iid": 918,
-    "title": "feat: #3320837 Improve UI for submission access",
-    "author": "lkmorlan",
-    "created_at": "2026-08-07T20:18:09.309Z",
-    "merged_at": "2026-10-06T16:20:27.307Z",
+    "iid": 1019,
+    "title": "Issue #3552213: Remove the obsolete Claro off-canvas checkbox and radio margin",
+    "author": "jrockowitz",
+    "created_at": "2026-12-17T19:29:31.631Z",
+    "merged_at": "2026-12-18T16:26:21.464Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/918"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1019"
   },
   {
     "project": "project/webform",
-    "iid": 913,
-    "title": "fix: #3614870 Pass $form parameter by reference to form alter hooks",
-    "author": "BenStallings",
-    "created_at": "2026-08-04T15:29:48.507Z",
-    "merged_at": "2026-10-07T16:04:14.816Z",
+    "iid": 1018,
+    "title": "Issue #3484324: Preserve the translation overview destination when editing the original language",
+    "author": "jrockowitz",
+    "created_at": "2026-12-17T19:06:51.408Z",
+    "merged_at": "2026-12-19T12:56:03.211Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/913"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1018"
   },
   {
     "project": "project/webform",
-    "iid": 901,
-    "title": "fix: #3612397 Add return type declaration to WebformTwigExtension::getFunctions()",
-    "author": "garvitasakhrani",
-    "created_at": "2026-07-22T05:04:46.827Z",
-    "merged_at": "2026-10-06T16:06:34.780Z",
+    "iid": 1017,
+    "title": "Issue #3590796: Show Weight and Parent fields under strict CSP",
+    "author": "jrockowitz",
+    "created_at": "2026-12-17T18:55:31.467Z",
+    "merged_at": "2026-12-18T15:52:47.414Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/901"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1017"
   },
   {
     "project": "project/webform",
-    "iid": 887,
-    "title": "fix: #3593002 Clarify WebformHandlerInterface documentation",
-    "author": "simplybobby",
-    "created_at": "2026-06-25T09:46:32.258Z",
-    "merged_at": "2026-07-07T15:42:54.947Z",
+    "iid": 1014,
+    "title": "Issue #3550661: Restore the fieldgroup reset in Webform submission forms",
+    "author": "jrockowitz",
+    "created_at": "2026-12-17T16:05:19.813Z",
+    "merged_at": "2026-12-18T16:25:55.896Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/887"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1014"
   },
   {
     "project": "project/pathauto",
