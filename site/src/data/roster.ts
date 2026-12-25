@@ -1,4 +1,4 @@
-import { Person } from '../types';
+import type { Person } from '../types';
 import { CONFIG } from '../config';
 
 const PROXY_URL = 'https://api.allorigins.win/raw?url='; // Use allorigins as it's reliable for text/html

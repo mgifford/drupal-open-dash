@@ -1,4 +1,4 @@
-import { MergeRequest } from '../types';
+import type { MergeRequest } from '../types';
 import { CONFIG, STORAGE_KEYS } from '../config';
 import { storage } from '../storage';
 

@@ -1,4 +1,4 @@
-import { Person, CommentEvent } from '../types';
+import type { CommentEvent } from '../types';
 import { CONFIG } from '../config';
 import { storage, cacheKey } from '../storage';
 

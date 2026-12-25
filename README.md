@@ -44,6 +44,7 @@ Transparency about AI involvement is a core value of this project. The following
 | AI Tool | Used For |
 |---|---|
 | **GitHub Copilot Coding Agent** | Scaffolding the initial project structure, generating boilerplate code, writing documentation (including `AGENTS.md` and `.github/copilot-instructions.md`), and implementing incremental code changes across multiple pull requests. |
+| **Claude Code** (Claude Opus 5.6) | Updating vulnerable dependencies and repairing the TypeScript build. |
 
 ### Runtime AI
 

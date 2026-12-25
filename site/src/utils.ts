@@ -1,5 +1,5 @@
-import { format, subMonths, startOfMonth, parseISO } from 'date-fns';
-import { CreditRecord, CommentEvent, MergeRequest, AggregatedData } from './types';
+import { format, subMonths, startOfMonth } from 'date-fns';
+import type { CreditRecord, CommentEvent, MergeRequest, AggregatedData } from './types';
 
 export const getMonthLabels = (months: number): string[] => {
     const labels = [];
