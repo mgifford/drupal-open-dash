@@ -1,4 +1,4 @@
-import { CreditRecord } from '../types';
+import type { CreditRecord } from '../types';
 import { CONFIG } from '../config';
 import { storage, cacheKey } from '../storage';
 

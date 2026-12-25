@@ -1,13 +1,11 @@
 import { useState, useEffect } from 'react';
 import { CONFIG } from './config';
-import { fetchRoster } from './data/roster';
-import { fetchContributionRecords } from './data/contributionRecords';
 // import { fetchCommentsForUser, resolveUid } from './data/drupalApiD7';
 // import { fetchMergeRequestDetails } from './data/gitlab';
-import { Person, CreditRecord } from './types';
+import type { Person, CreditRecord } from './types';
 import { aggregateData, getMonthLabels } from './utils';
 import { Chart as ChartJS, CategoryScale, LinearScale, PointElement, LineElement, BarElement, Title, Tooltip, Legend } from 'chart.js';
-import { Line, Bar } from 'react-chartjs-2';
+import { Line } from 'react-chartjs-2';
 
 ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, BarElement, Title, Tooltip, Legend);
 
@@ -18,27 +16,24 @@ function App() {
   const [error, setError] = useState('');
   const [status, setStatus] = useState('');
 
-  const [months, setMonths] = useState(CONFIG.defaultMonths);
-  const [org] = useState(CONFIG.defaultOrg);
+  const [months] = useState(CONFIG.defaultMonths);
 
   useEffect(() => {
-    loadData();
+    loadSnapshotData();
   }, []);
 
-  const loadData = async () => {
+  const loadSnapshotData = async () => {
     setLoading(true);
-    setStatus('Fetching roster...');
+    setStatus('Loading snapshot data...');
     try {
-      const roster = await fetchRoster();
-      setPeople(roster);
-      
-      setStatus('Fetching contribution credits...');
-      const creditRecords = await fetchContributionRecords(org, months, (c) => setStatus(`Fetched ${c} credits...`));
-      setCredits(creditRecords);
+      // Load static JSON files from public/data
+      const rosterRes = await fetch('data/roster.json');
+      const roster: Pick<Person, 'username'>[] = await rosterRes.json();
+      setPeople(roster.map(({ username }) => ({ username, profileUrl: `https://www.drupal.org/u/${username}` })));
 
-      // Trigger other fetches (comments, MRs) in parallel or sequence
-      // For MVP, just credits
-      
+      const creditsRes = await fetch('data/credits.json');
+      const creditRecords = await creditsRes.json();
+      setCredits(creditRecords);
     } catch (e: any) {
       setError(e.message);
     } finally {
@@ -53,29 +48,27 @@ function App() {
   const chartData = {
     labels: monthLabels,
     datasets: [
-    useEffect(() => {
-      loadSnapshotData();
-    }, []);
+      {
+        label: 'Credits',
+        data: monthLabels.map(m => aggregated.creditsByMonth[m]),
         borderColor: 'rgb(53, 162, 235)',
-    const loadSnapshotData = async () => {
-      setLoading(true);
-      setStatus('Loading snapshot data...');
-      try {
-        // Load static JSON files from public/data
-        const rosterRes = await fetch('/data/roster.json');
-        const roster = await rosterRes.json();
-        setPeople(roster);
-      
-        const creditsRes = await fetch('/data/credits.json');
-        const creditRecords = await creditsRes.json();
-        setCredits(creditRecords);
-      } catch (e: any) {
-        setError(e.message);
-      } finally {
-        setLoading(false);
-        setStatus('');
-      }
-    };
+        backgroundColor: 'rgba(53, 162, 235, 0.5)',
+      },
+    ],
+  };
+
+  return (
+    <div className="p-8">
+      <h1 className="text-2xl font-bold mb-4">Drupal Open Dashboard</h1>
+
+      {error && (
+        <div role="alert" className="mb-4">
+          {error}
+        </div>
+      )}
+
+      {loading && (
+        <div role="status" className="mb-4">
           Loading: {status}
         </div>
       )}
