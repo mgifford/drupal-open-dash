@@ -101,103 +101,103 @@
   },
   {
     "project": "project/webform",
-    "iid": 1042,
-    "title": "Issue #3585969 by Codex: Handle missing Contribute module",
-    "author": "jrockowitz",
-    "created_at": "2026-12-18T22:09:48.193Z",
-    "merged_at": "2026-12-19T12:35:38.285Z",
-    "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1042"
-  },
-  {
-    "project": "project/webform",
-    "iid": 1040,
-    "title": "Issue #3530205: Close the off-canvas element editor through Drupal's dialog API",
-    "author": "jrockowitz",
-    "created_at": "2026-12-18T21:28:39.168Z",
-    "merged_at": "2026-12-19T12:12:08.730Z",
-    "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1040"
-  },
-  {
-    "project": "project/webform",
-    "iid": 1037,
-    "title": "Make Tabby Optional",
-    "author": "jrockowitz",
-    "created_at": "2026-12-18T19:09:14.983Z",
-    "merged_at": "2026-12-19T12:10:46.022Z",
-    "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1037"
-  },
-  {
-    "project": "project/webform",
-    "iid": 1035,
-    "title": "Issue #3523314: Document access for the default embedded webform submissions display",
-    "author": "jrockowitz",
-    "created_at": "2026-12-18T17:54:00.599Z",
-    "merged_at": "2026-12-19T12:15:06.106Z",
-    "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1035"
-  },
-  {
-    "project": "project/webform",
-    "iid": 1028,
-    "title": "#3647937: Options limit: a boolean limit of 0 saved in the UI is treated as unlimited",
+    "iid": 1104,
+    "title": "#3649469: Skip testDrushExport with Drush 15 or later",
     "author": "gokhan.mertcan",
-    "created_at": "2026-12-18T10:05:19.520Z",
-    "merged_at": "2026-12-18T15:57:48.336Z",
+    "created_at": "2026-12-25T06:37:32.143Z",
+    "merged_at": "2026-12-25T11:38:36.843Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1028"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1104"
   },
   {
     "project": "project/webform",
-    "iid": 1027,
-    "title": "#3647920: Email handler sends the \"Empty\" option email when an option with value 0 is selected",
-    "author": "gokhan.mertcan",
-    "created_at": "2026-12-18T08:39:22.301Z",
-    "merged_at": "2026-12-18T16:39:28.652Z",
-    "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1027"
-  },
-  {
-    "project": "project/webform",
-    "iid": 1019,
-    "title": "Issue #3552213: Remove the obsolete Claro off-canvas checkbox and radio margin",
+    "iid": 1101,
+    "title": "Issue #3649406: Preserve original webform configuration during bulk actions",
     "author": "jrockowitz",
-    "created_at": "2026-12-17T19:29:31.631Z",
-    "merged_at": "2026-12-18T16:26:21.464Z",
+    "created_at": "2026-12-24T18:08:53.404Z",
+    "merged_at": "2026-12-24T19:20:04.592Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1019"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1101"
   },
   {
     "project": "project/webform",
-    "iid": 1018,
-    "title": "Issue #3484324: Preserve the translation overview destination when editing the original language",
-    "author": "jrockowitz",
-    "created_at": "2026-12-17T19:06:51.408Z",
-    "merged_at": "2026-12-19T12:56:03.211Z",
+    "iid": 1096,
+    "title": "fix: #3649132 Make the Telephone element compatible with libphonenumber-for-php 9",
+    "author": "pinesh",
+    "created_at": "2026-12-23T11:01:25.209Z",
+    "merged_at": "2026-12-23T16:23:08.858Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1018"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1096"
   },
   {
     "project": "project/webform",
-    "iid": 1017,
-    "title": "Issue #3590796: Show Weight and Parent fields under strict CSP",
-    "author": "jrockowitz",
-    "created_at": "2026-12-17T18:55:31.467Z",
-    "merged_at": "2026-12-18T15:52:47.414Z",
+    "iid": 1095,
+    "title": "fix: #3279937 Load all elements when a webform is used in another language than it was loaded in",
+    "author": "pinesh",
+    "created_at": "2026-12-23T10:41:11.569Z",
+    "merged_at": "2026-12-23T16:26:25.588Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1017"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1095"
   },
   {
     "project": "project/webform",
-    "iid": 1014,
-    "title": "Issue #3550661: Restore the fieldgroup reset in Webform submission forms",
-    "author": "jrockowitz",
-    "created_at": "2026-12-17T16:05:19.813Z",
-    "merged_at": "2026-12-18T16:25:55.896Z",
+    "iid": 1094,
+    "title": "fix: #3317761 Do not add an empty item to multiple composites with required sub-elements",
+    "author": "pinesh",
+    "created_at": "2026-12-23T09:58:26.777Z",
+    "merged_at": "2026-12-23T16:27:14.940Z",
     "state": "merged",
-    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1014"
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1094"
+  },
+  {
+    "project": "project/webform",
+    "iid": 1093,
+    "title": "fix: #3351164 Validate required file and date/time elements in conditionally visible composites",
+    "author": "pinesh",
+    "created_at": "2026-12-23T08:03:57.480Z",
+    "merged_at": "2026-12-23T16:27:59.268Z",
+    "state": "merged",
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1093"
+  },
+  {
+    "project": "project/webform",
+    "iid": 1088,
+    "title": "Issue #3573354: Suppress nested webforms in Layout Paragraphs builder previews",
+    "author": "jrockowitz",
+    "created_at": "2026-12-23T01:40:16.659Z",
+    "merged_at": "2026-12-23T06:44:04.963Z",
+    "state": "merged",
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1088"
+  },
+  {
+    "project": "project/webform",
+    "iid": 1087,
+    "title": "Issue #3648665: Move legacy token hooks from includes/webform.tokens.inc into webform.module",
+    "author": "rvkeerthi99-at-gmail.com",
+    "created_at": "2026-12-22T14:08:38.419Z",
+    "merged_at": "2026-12-22T16:11:44.434Z",
+    "state": "merged",
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1087"
+  },
+  {
+    "project": "project/webform",
+    "iid": 1084,
+    "title": "fix: #3612849 Allow an empty default file upload limit per form message",
+    "author": "pinesh",
+    "created_at": "2026-12-22T13:18:24.384Z",
+    "merged_at": "2026-12-23T16:28:41.077Z",
+    "state": "merged",
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1084"
+  },
+  {
+    "project": "project/webform",
+    "iid": 1083,
+    "title": "fix: #3580067 Warn when a webform translation cannot be saved because core discards it",
+    "author": "pinesh",
+    "created_at": "2026-12-22T12:16:05.438Z",
+    "merged_at": "2026-12-23T16:35:05.941Z",
+    "state": "merged",
+    "web_url": "https://git.drupalcode.org/project/webform/-/merge_requests/1083"
   },
   {
     "project": "project/pathauto",
